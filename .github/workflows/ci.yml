@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.1', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          tools: composer
+      - name: Instalar dependencias
+        run: composer install --no-interaction --no-progress
+      - name: Verificar sintaxis de los ejemplos
+        run: git ls-files '*.php' | xargs -n1 php -l
+      - name: Verificar que Guzzle carga
+        run: php -r "require 'vendor/autoload.php'; new GuzzleHttp\\Client();"

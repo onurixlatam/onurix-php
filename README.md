@@ -1,5 +1,7 @@
 # Ejemplos de Cliente API de Onurix en PHP
 
+[![CI](https://github.com/onurixlatam/onurix-php/actions/workflows/ci.yml/badge.svg)](https://github.com/onurixlatam/onurix-php/actions/workflows/ci.yml)
+
 [![PHP](https://img.shields.io/badge/PHP-7.0+-777BB4?style=flat&logo=php&logoColor=white)](https://php.net)
 [![PHP](https://img.shields.io/badge/PHP-8.0+-777BB4?style=flat&logo=php&logoColor=white)](https://php.net)
 
