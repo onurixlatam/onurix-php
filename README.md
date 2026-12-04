@@ -1,6 +1,7 @@
 # Ejemplos de Cliente API de Onurix en PHP
 
 [![CI](https://github.com/onurixlatam/onurix-php/actions/workflows/ci.yml/badge.svg)](https://github.com/onurixlatam/onurix-php/actions/workflows/ci.yml)
+[![Importar en Postman](https://img.shields.io/badge/Postman-Importar_colección-FF6C37?style=flat&logo=postman&logoColor=white)](https://github.com/onurixlatam/postman#-installation)
 
 [![PHP](https://img.shields.io/badge/PHP-7.0+-777BB4?style=flat&logo=php&logoColor=white)](https://php.net)
 [![PHP](https://img.shields.io/badge/PHP-8.0+-777BB4?style=flat&logo=php&logoColor=white)](https://php.net)
@@ -29,6 +30,7 @@ Este repositorio contiene ejemplos de código en PHP para interactuar con la **A
     - [Parámetros Comunes](#parámetros-comunes)
     - [Parámetros Específicos](#parámetros-específicos)
     - [Ejemplo de parámetros para `sms/SendSMS.php`](#ejemplo-de-parámetros-para-smssendsmsphp)
+  - [🧪 Probar sin código con Postman](#-probar-sin-código-con-postman)
   - [📚 Documentación Completa de la API](#-documentación-completa-de-la-api)
   - [📄 Licencia](#-licencia)
   - [📞 Soporte](#-soporte)
@@ -178,6 +180,20 @@ $data = [
     ]
 ];
 ```
+
+## 🧪 Probar sin código con Postman
+
+¿Quieres probar la API antes de escribir código? Importa la colección oficial de Postman, que trae todos los endpoints listos:
+
+1. Abre Postman (aplicación de escritorio o [versión web](https://web.postman.co/)).
+2. Haz clic en **Import**.
+3. Pega este enlace y haz clic en **Import**:
+   ```
+   https://raw.githubusercontent.com/onurixlatam/postman/main/Onurix-API.postman_collection.json
+   ```
+4. Guarda tus credenciales en el **Vault** de Postman (botón *Vault*, abajo a la derecha) como `onurix_client_id` y `onurix_key`.
+
+Más detalles en el repositorio [onurixlatam/postman](https://github.com/onurixlatam/postman).
 
 ## 📚 Documentación Completa de la API
 
