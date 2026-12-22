@@ -66,12 +66,12 @@ A continuación, se detalla cada endpoint de ejemplo y el método HTTP que utili
 | :------------------------------- | :----- | :--------------------------------------- |
 | `AssociateContactToGroup.php`    | `POST` | Asocia un contacto a un grupo.           |
 | `ContactCreate.php`              | `POST` | Crea un nuevo contacto.                  |
-| `ContactDelete.php`              | `POST` | Elimina un contacto.                     |
+| `ContactDelete.php`              | `DELETE` | Elimina un contacto.                     |
 | `ContactGroupList.php`           | `GET`  | Lista los contactos de un grupo.         |
 | `ContactUpdate.php`              | `POST` | Actualiza la información de un contacto. |
-| `DissasociateContactToGroup.php` | `POST` | Desasocia un contacto de un grupo.       |
+| `DissasociateContactToGroup.php` | `DELETE` | Desasocia un contacto de un grupo.       |
 | `GroupCreate.php`                | `POST` | Crea un nuevo grupo de contactos.        |
-| `GroupDelete.php`                | `POST` | Elimina un grupo de contactos.           |
+| `GroupDelete.php`                | `DELETE` | Elimina un grupo de contactos.           |
 | `GroupList.php`                  | `GET`  | Lista todos los grupos de la cuenta.     |
 | `GroupUpdate.php`                | `POST` | Actualiza el nombre de un grupo.         |
 
@@ -84,7 +84,7 @@ A continuación, se detalla cada endpoint de ejemplo y el método HTTP que utili
 ### URL
 | Archivo            | Método | Descripción                                |
 | :----------------- | :----- | :----------------------------------------- |
-| `Statistics.php`   | `GET`  | Obtiene las estadísticas de una URL corta. |
+| `Statistics.php`   | `POST` | Obtiene las estadísticas de una URL corta. |
 | `URLShortener.php` | `POST` | Crea una URL corta.                        |
 
 ### WhatsApp
@@ -153,7 +153,7 @@ Para usar los ejemplos, necesitas reemplazar los valores de los placeholders (`A
 | **Llamadas** | `audio-code`           | ID de un audio previamente cargado en la plataforma.                        |
 | **URL**      | `url-long`             | La URL original que deseas acortar.                                         |
 | **URL**      | `alias`                | (Opcional) Alias personalizado para la URL corta.                           |
-| **WhatsApp** | `templateId`           | ID de la plantilla de WhatsApp aprobada por Meta.                           |
+| **WhatsApp** | `template-id`          | ID de la plantilla de WhatsApp aprobada por Meta.                           |
 | **WhatsApp** | `data`                 | Un array de PHP que se convertirá a JSON con los valores para la plantilla. |
 | **WhatsApp** | `phone-sender-id`      | ID del número remitente registrado en Meta. |
 | **WhatsApp** | `message`              | Objeto con el tipo (`text`, `image`, `document`, `video` o `audio`) y el valor del mensaje. Para un archivo, el valor es un arreglo con `link` o `meta_media_id`. |
