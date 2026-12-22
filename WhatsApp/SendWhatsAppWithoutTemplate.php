@@ -20,6 +20,16 @@ $body = [
     ]
 ];
 
+// Para enviar un archivo, quite los comentarios de este bloque. Tipos: "image", "document", "video" o "audio".
+// $body["message"] = [
+//     "type" => "document",
+//     "value" => [
+//         "link" => "AQUI_URL_HTTPS_PUBLICA_DEL_ARCHIVO", // O "meta_media_id" con el ID de un archivo ya subido a Meta, nunca ambos
+//         "filename" => "AQUI_NOMBRE_DEL_ARCHIVO.pdf", // Solo para "document", donde es obligatorio
+//         "caption" => "AQUI_TEXTO_QUE_ACOMPANA_AL_ARCHIVO" // Opcional, hasta 1024 caracteres. No aplica a "audio"
+//     ]
+// ];
+
 $response = $client->post("https://www.onurix.com/api/v1/whatsapp/send/no-template?key=$key&client=$clientId&phone-sender-id=$phoneSenderId", [
     'headers' => ['Content-Type' => 'application/json'],
     'body' => json_encode($body)
